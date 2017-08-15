@@ -22,7 +22,7 @@ In sbt console
 
 In file *application.conf* setup the port in which the service will be listening
 
-```json
+```
 play.server {
     http {
         address = 127.0.0.1
