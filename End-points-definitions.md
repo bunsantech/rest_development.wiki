@@ -46,9 +46,9 @@ End point definitions are listed on conf/routes file
 # Home page
 GET     /               controllers.HomeController.index
 ```
-Each line difines http method, path, and the method of the controller who its going to hanndle the request
+Each line difines http method, path, and the method of the controller who its going to handle the request
 
-I order to define more end points, we just list them in the nex line
+In order to define more end points, we just add them in the nex line
 
 ```
 # An example controller showing a sample home page
