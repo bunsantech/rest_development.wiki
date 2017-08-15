@@ -22,7 +22,6 @@ Adding this new controller will return response as JSON.
 @RestController
 public class GreetingController {
 
-    private static final String template = "Hello, %s!";
     private final AtomicLong counter = new AtomicLong();
 
     @RequestMapping(value = "/greeting", method = RequestMethod.POST)
