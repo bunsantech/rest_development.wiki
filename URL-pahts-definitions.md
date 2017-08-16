@@ -1,6 +1,6 @@
 ### Spring Boot
 
-End point definitions are made trought Rest Controllers.
+URL paths definitions are made trought Rest Controllers.
 
 We can define a new rest controller using the @RestController annotation 
 
@@ -40,7 +40,7 @@ public class GreetingController {
 
 ### Play 2
 
-End point definitions are listed on conf/routes file
+URL paths definitions are listed on conf/routes file
 
 ```
 # Home page
