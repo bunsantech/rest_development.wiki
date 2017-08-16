@@ -81,5 +81,7 @@ And then we can use it in our controller as follows:
 
 Example request:
 
+```
 curl "http://localhost:9000/count" \
      -H "X-AUTH-TOKEN: \"Test\""
+```
