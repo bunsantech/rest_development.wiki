@@ -32,22 +32,3 @@ In SBT console, run the application
 ```
 [play-java-starter-example] $ run
 ```
-# Get dependencies
-````
-$ mix deps.get
-````
-
-##### Production
-
-In SBT console, run the dist command
-```
-[play-java-starter-example] $ dist
-```
-
-This produces a ZIP file containing all JAR files needed to run your application in the target/universal folder of your application.
-
-Launch application
-
-```
-./bin/play-java-starter-example
-```
