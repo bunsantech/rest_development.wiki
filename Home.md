@@ -1,1 +1,7 @@
-Welcome to the rest_development wiki!
+[Project Structure](https://github.com/bunsantech/rest_development/wiki/Project-Structure)
+[URL Paths Definitions](https://github.com/bunsantech/rest_development/wiki/URL-paths-definitions)
+[Controllers](https://github.com/bunsantech/rest_development/wiki/Controllers)
+[Securing API](https://github.com/bunsantech/rest_development/wiki/Securing-API)
+[MyBatis Integration](https://github.com/bunsantech/rest_development/wiki/MyBatis-Integration)
+[Configuration](https://github.com/bunsantech/rest_development/wiki/Configuration)
+[Up and Running](https://github.com/bunsantech/rest_development/wiki/Up-and-running)
