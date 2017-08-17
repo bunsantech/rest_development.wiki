@@ -21,7 +21,7 @@ http://locahost:8080/
 ````
 
 
-We can agreagate more controllers creating new classes and adding the  @RestController annotation
+We can agreagate more controllers creating new classes and adding the @RestController annotation
 
 ```java
 @RestController
