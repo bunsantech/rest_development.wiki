@@ -48,7 +48,7 @@ GET     /               controllers.HomeController.index
 ```
 Each line difines http method, path, and the method of the controller who its going to handle the request
 
-In order to define more end points, we just add them in the nex line
+In order to define more paths, we just add them in the nex line
 
 ```
 # An example controller showing a sample home page
