@@ -5,3 +5,4 @@
 - [MyBatis Integration](https://github.com/bunsantech/rest_development/wiki/MyBatis-Integration)
 - [Configuration](https://github.com/bunsantech/rest_development/wiki/Configuration)
 - [Up and Running](https://github.com/bunsantech/rest_development/wiki/Up-and-running)
+- [oAuth2 Authentication](https://github.com/bunsantech/rest_development/wiki/Securing-API-oAouth2)
