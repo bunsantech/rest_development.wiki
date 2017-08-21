@@ -53,7 +53,12 @@ public class OAuth2Config extends AuthorizationServerConfigurerAdapter {
 	public void configure(AuthorizationServerEndpointsConfigurer configurer) throws Exception {
 	 	configurer.authenticationManager(authenticationManager);
 	 	configurer.userDetailsService(userDetailsService);
-	 }
+	}
+
+        @Override
+	public void configure(AuthorizationServerSecurityConfigurer oauthServer) throws Exception {
+		oauthServer.allowFormAuthenticationForClients();
+	}
 
 	@Override
 	public void configure(ClientDetailsServiceConfigurer clients) throws Exception {
@@ -62,5 +67,4 @@ public class OAuth2Config extends AuthorizationServerConfigurerAdapter {
 	}
 }
 ```
-
 
