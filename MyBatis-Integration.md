@@ -76,6 +76,28 @@ db.user=dbuser
 db.pass=dbpass
 ```
 
+#### MyBatis configuration location
+
+```
+mybatis.configuration=mybatis/configuration.xml
+```
+
+```xml
+<configuration>
+  <environments default="development">
+    <environment id="development">
+      <transactionManager type="JDBC" />
+      <dataSource type="POOLED">
+        <property name="driver" value="${driver}"/>
+        <property name="url" value="${url}"/>
+        <property name="username" value="${user}"/>
+        <property name="password" value="${pass}"/>
+      </dataSource>
+    </environment>
+  </environments>
+</configuration> 
+```
+
 #### Using an SqlSession
 
 You can get access to a SqlSessionFactory anywhere in your code by simply caling *IbatisSessionFactory.get()*
