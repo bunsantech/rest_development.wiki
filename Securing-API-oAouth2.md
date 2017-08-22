@@ -152,3 +152,46 @@ Then we request credentials to the autorization server, to get an authorization 
 ```
 curl -X "POST" "http://localhost:4010/oauth/token?grant_type=password&scope=read%2Bwrite&client_id=gigy&client_secret=secret&username=peter%40example.com&password=$2a$10$D4OLKI6yy68crm.3imC9X.P2xqKHs5TloWUcr6z5XdOqnTrAK84r%0A"
 ```
+
+#### Play 2
+
+```
+There are two very different versions of OAuth: OAuth 1.0 and OAuth 2.0. Version 2 is simple enough to be implemented easily without library or helpers, so Play only provides support for OAuth 1.0.
+```
+
+
+#### Class for oauth resoruces
+
+```java
+public class ActionOauthAuthenticator extends Security.Authenticator { 
+ ...
+}
+```
+
+#### Authorize controller
+
+```java
+@Security.Authenticated(ActionOauthAuthenticator.class)
+    public Result authorize() {
+        ObjectNode result = Json.newObject();
+        result.put("token", "$2a$10$D4OLKI6yy68crm.3imC9X.P2xqKHs5TloWUcr6z5XdOqnTrAK84r");
+        return ok(result);
+    }
+```
+
+#### Class for athenticated paths
+```java
+public class ActionAuthenticator extends Security.Authenticator { 
+ ...
+}
+```
+
+#### Athenticated controller
+```java
+@Security.Authenticated(ActionAuthenticator.class)
+    public Result count() {
+        ObjectNode result = Json.newObject();
+        result.put("current_count", Integer.toString(counter.nextCount()));
+        return ok(result);
+    }
+```
